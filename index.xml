@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>뇌과학 LLM Wiki</title>
+      <link>https://hjchoiSNU.github.io/llm-wiki</link>
+      <description>최근 10 건 on 뇌과학 LLM Wiki</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>뇌과학 LLM Wiki</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/</guid>
+    <description><![CDATA[ Wiki Index 뇌과학 연구 지식 위키. 자료가 추가될 때마다 갱신됩니다. 총 페이지: 260 (+ index.md, log.md) 마지막 갱신: 2026-06-21 카테고리는 자료가 쌓이며 진화합니다. 한 카테고리가 30개를 넘으면 분할 검토. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 23:27:11 GMT</pubDate>
+  </item><item>
+    <title>log</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/log</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/log</guid>
+    <description><![CDATA[ Wiki Log 작업 이력. append-only, 시간 역순(최신이 위). 형식: ## YYYY-MM-DD HH:MM — {ingest|query|lint|init|other} 한 줄 요약. 변경된 페이지는 [[wikilink]]로. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 23:27:11 GMT</pubDate>
+  </item><item>
+    <title>Berridge 2023 — Separating desire from prediction of outcome value</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/berridge-2023-separating-desire-from-prediction-of</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/berridge-2023-separating-desire-from-prediction-of</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 ‘갈망(wanting, incentive salience)’은 ‘결과가치 예측’으로 환원되지 않는 독립 동기 과정이라는 Berridge의 정면 논증. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item><item>
+    <title>Davies 2026 — Elecoglipron, an Oral Small-Molecule GLP-1RA in Obesity/Overweight (VISTA)</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/davies-2026-elecoglipron-an-oral-small</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/davies-2026-elecoglipron-an-oral-small</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 경구 1일 1회 소분자 GLP-1 수용체 작용제 elecoglipron(AZD5004)의 phase 2. 음식·물 제한 없이 복용, 26주 최대 −10.5% 감량. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item><item>
+    <title>Kaplan 2026 — Survodutide in Adults with Obesity and At-Risk MASLD (SYNCHRONIZE-MASLD)</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/kaplan-2026-survodutide-in-adults-with</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/kaplan-2026-survodutide-in-adults-with</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 survodutide(글루카곤-R/GLP-1R 이중 작용제)가 비만+at-risk MASLD에서 체중과 독립적으로 간지방·간염증을 개선함을 보인 phase 3. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item><item>
+    <title>le Roux 2026 — Survodutide Once Weekly for the Treatment of Adults with Obesity (SYNCHRONIZE-1)</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/le-roux-2026-survodutide-once-weekly-for</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/le-roux-2026-survodutide-once-weekly-for</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 글루카곤 수용체(glucagon receptor)/GLP-1 수용체 이중 작용제 survodutide의 phase 3 비만 임상. 76주 −13.0% 감량(위약 −5.4%). ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item><item>
+    <title>O&#039;Doherty 2016 — Multiple Systems for the Motivational Control of Behavior (book chapter)</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/odoherty-2016-multiple-systems-for-the-motivational</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/odoherty-2016-multiple-systems-for-the-motivational</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 인간 fMRI로 동기 행동이 세 의사결정 시스템 — goal-directed(목표지향)·habitual(습관)·Pavlovian — 의 병렬·상호작용으로 통제됨을 정리. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item><item>
+    <title>Behavioral Neuroscience of Motivation (Simpson &amp; Balsam eds. 2016) — 책 hub</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/overview-behavioral-neuroscience-of-motivation-2016</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/overview-behavioral-neuroscience-of-motivation-2016</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 동기(motivation)를 “비용–편익 계산이 행동의 방향(direction)과 활력(vigor)을 정한다”는 통합 틀로 정리한 편저서(5부 21장). ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item><item>
+    <title>차세대 인크레틴·비만 약물 임상시험 모음 (2026)</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/overview-next-gen-incretin-obesity-drugs-2026</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/overview-next-gen-incretin-obesity-drugs-2026</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 2026년 상반기에 쏟아진 차세대 비만·대사 약물 5건(주 1회 주사 dual agonist, 1일 1회 경구 소분자 GLP-1RA, amylin+GLP-1 복합)을 한 곳에 모은 hub. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item><item>
+    <title>식락학 Ch 20 — 오피오이드 및 도파민 시스템: ‘좋아함(liking)’과 ‘갈망(wanting)’의 신경화학</title>
+    <link>https://hjchoiSNU.github.io/llm-wiki/overview-sikrakhak-ch20-opioid-dopamine-liking-wanting</link>
+    <guid>https://hjchoiSNU.github.io/llm-wiki/overview-sikrakhak-ch20-opioid-dopamine-liking-wanting</guid>
+    <description><![CDATA[  연구 방향 관점의 핵심 사용자 본인이 집필한 식락학(食樂學) 교재 Ch 20의 위키 정리본. 음식 보상을 **오피오이드가 작은 쾌락 핫스폿에서 증폭하는 ‘좋아함’**과 **중변연계 도파민이 넓은 회로에서 생성하는 ‘갈망’**으로 분해. ]]></description>
+    <pubDate>Sat, 20 Jun 2026 15:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr"><head><title>[중견연구 연구계획서·상세] LH·NAc의 NMPU 식욕 담당 신경 발굴 — CaRMA·TRU-FACT·Cal-Light 통합</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="뇌과학 LLM Wiki"/><meta property="og:title" content="[중견연구 연구계획서·상세] LH·NAc의 NMPU 식욕 담당 신경 발굴 — CaRMA·TRU-FACT·Cal-Light 통합"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="[중견연구 연구계획서·상세] LH·NAc의 NMPU 식욕 담당 신경 발굴 — CaRMA·TRU-FACT·Cal-Light 통합"/><meta name="twitter:description" content="연구 방향 관점의 핵심 LH·NAc NMPU 신경 발굴 계획서의 한국연구재단 중견연구 상세 양식 버전(배경·선행연구·방법 대폭 확장)."/><meta property="og:description" content="연구 방향 관점의 핵심 LH·NAc NMPU 신경 발굴 계획서의 한국연구재단 중견연구 상세 양식 버전(배경·선행연구·방법 대폭 확장)."/><meta property="og:image:alt" content="연구 방향 관점의 핵심 LH·NAc NMPU 신경 발굴 계획서의 한국연구재단 중견연구 상세 양식 버전(배경·선행연구·방법 대폭 확장)."/><meta property="twitter:domain" content="hjchoiSNU.github.io/llm-wiki"/><meta property="og:url" content="https://hjchoisnu.github.io/llm-wiki/proposal-lh-nac-nmpu-nrf-junggyeon"/><meta property="twitter:url" content="https://hjchoisnu.github.io/llm-wiki/proposal-lh-nac-nmpu-nrf-junggyeon"/><link rel="icon" href="./static/icon.png"/><meta name="description" content="연구 방향 관점의 핵심 LH·NAc NMPU 신경 발굴 계획서의 한국연구재단 중견연구 상세 양식 버전(배경·선행연구·방법 대폭 확장)."/><meta name="generator" content="Quartz"/><link href="./index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL1VzZXJzL3NoL0RvY3VtZW50cy9naXQtcmVwby9jaG9pLWxsbS13aWtpL3F1YXJ0ei9jb21wb25lbnRzL3N0eWxlcyIsInNvdXJjZXMiOlsibWVybWFpZC5pbmxpbmUuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTs7O0FBS0Y7RUFDRTtFQUNBOzs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7O0FBSUY7RUFDRTtFQUNBO0VBQ0EiLCJzb3VyY2VzQ29udGVudCI6WyIuZXhwYW5kLWJ1dHRvbiB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgZGlzcGxheTogZmxleDtcbiAgZmxvYXQ6IHJpZ2h0O1xuICBwYWRkaW5nOiAwLjRyZW07XG4gIG1hcmdpbjogMC4zcmVtO1xuICByaWdodDogMDsgLy8gTk9URTogcmlnaHQgd2lsbCBiZSBzZXQgaW4gbWVybWFpZC5pbmxpbmUudHNcbiAgY29sb3I6IHZhcigtLWdyYXkpO1xuICBib3JkZXItY29sb3I6IHZhcigtLWRhcmspO1xuICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkO1xuICBib3JkZXItcmFkaXVzOiA1cHg7XG4gIG9wYWNpdHk6IDA7XG4gIHRyYW5zaXRpb246IDAuMnM7XG5cbiAgJiA+IHN2ZyB7XG4gICAgZmlsbDogdmFyKC0tbGlnaHQpO1xuICAgIGZpbHRlcjogY29udHJhc3QoMC4zKTtcbiAgfVxuXG4gICY6aG92ZXIge1xuICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICBib3JkZXItY29sb3I6IHZhcigtLXNlY29uZGFyeSk7XG4gIH1cblxuICAmOmZvY3VzIHtcbiAgICBvdXRsaW5lOiAwO1xuICB9XG59XG5cbnByZSB7XG4gICY6aG92ZXIgPiAuZXhwYW5kLWJ1dHRvbiB7XG4gICAgb3BhY2l0eTogMTtcbiAgICB0cmFuc2l0aW9uOiAwLjJzO1xuICB9XG59XG5cbiNtZXJtYWlkLWNvbnRhaW5lciB7XG4gIHBvc2l0aW9uOiBmaXhlZDtcbiAgY29udGFpbjogbGF5b3V0O1xuICB6LWluZGV4OiA5OTk7XG4gIGxlZnQ6IDA7XG4gIHRvcDogMDtcbiAgd2lkdGg6IDEwMHZ3O1xuICBoZWlnaHQ6IDEwMHZoO1xuICBvdmVyZmxvdzogaGlkZGVuO1xuICBkaXNwbGF5OiBub25lO1xuICBiYWNrZHJvcC1maWx0ZXI6IGJsdXIoNHB4KTtcbiAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjUpO1xuXG4gICYuYWN0aXZlIHtcbiAgICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7XG4gIH1cblxuICAmID4gI21lcm1haWQtc3BhY2Uge1xuICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICAgIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgdG9wOiA1MCU7XG4gICAgbGVmdDogNTAlO1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIC01MCUpO1xuICAgIGhlaWdodDogODB2aDtcbiAgICB3aWR0aDogODB2dztcbiAgICBvdmVyZmxvdzogaGlkZGVuO1xuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRlbnQge1xuICAgICAgcG9zaXRpb246IHJlbGF0aXZlO1xuICAgICAgdHJhbnNmb3JtLW9yaWdpbjogMCAwO1xuICAgICAgdHJhbnNpdGlvbjogdHJhbnNmb3JtIDAuMXMgZWFzZTtcbiAgICAgIG92ZXJmbG93OiB2aXNpYmxlO1xuICAgICAgbWluLWhlaWdodDogMjAwcHg7XG4gICAgICBtaW4td2lkdGg6IDIwMHB4O1xuXG4gICAgICBwcmUge1xuICAgICAgICBtYXJnaW46IDA7XG4gICAgICAgIGJvcmRlcjogbm9uZTtcbiAgICAgIH1cblxuICAgICAgc3ZnIHtcbiAgICAgICAgbWF4LXdpZHRoOiBub25lO1xuICAgICAgICBoZWlnaHQ6IGF1dG87XG4gICAgICB9XG4gICAgfVxuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRyb2xzIHtcbiAgICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgICAgIGJvdHRvbTogMjBweDtcbiAgICAgIHJpZ2h0OiAyMHB4O1xuICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgIGdhcDogOHB4O1xuICAgICAgcGFkZGluZzogOHB4O1xuICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgIGJvcmRlci1yYWRpdXM6IDZweDtcbiAgICAgIGJveC1zaGFkb3c6IDAgMnB4IDRweCByZ2JhKDAsIDAsIDAsIDAuMSk7XG4gICAgICB6LWluZGV4OiAyO1xuXG4gICAgICAubWVybWFpZC1jb250cm9sLWJ1dHRvbiB7XG4gICAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gICAgICAgIGp1c3RpZnktY29udGVudDogY2VudGVyO1xuICAgICAgICB3aWR0aDogMzJweDtcbiAgICAgICAgaGVpZ2h0OiAzMnB4O1xuICAgICAgICBwYWRkaW5nOiAwO1xuICAgICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICAgIGNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgICAgICAgYm9yZGVyLXJhZGl1czogNHB4O1xuICAgICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgICAgIGZvbnQtc2l6ZTogMTZweDtcbiAgICAgICAgZm9udC1mYW1pbHk6IHZhcigtLWJvZHlGb250KTtcbiAgICAgICAgdHJhbnNpdGlvbjogYWxsIDAuMnMgZWFzZTtcblxuICAgICAgICAmOmhvdmVyIHtcbiAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICB9XG5cbiAgICAgICAgJjphY3RpdmUge1xuICAgICAgICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgxcHgpO1xuICAgICAgICB9XG5cbiAgICAgICAgLy8gU3R5bGUgdGhlIHJlc2V0IGJ1dHRvbiBkaWZmZXJlbnRseVxuICAgICAgICAmOm50aC1jaGlsZCgyKSB7XG4gICAgICAgICAgd2lkdGg6IGF1dG87XG4gICAgICAgICAgcGFkZGluZzogMCAxMnB4O1xuICAgICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgfVxuICAgICAgfVxuICAgIH1cbiAgfVxufVxuIl19 */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="./prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("./static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://hjchoiSNU.github.io/llm-wiki/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://hjchoiSNU.github.io/llm-wiki/proposal-lh-nac-nmpu-nrf-junggyeon-og-image.webp"/><meta property="og:image:url" content="https://hjchoiSNU.github.io/llm-wiki/proposal-lh-nac-nmpu-nrf-junggyeon-og-image.webp"/><meta name="twitter:image" content="https://hjchoiSNU.github.io/llm-wiki/proposal-lh-nac-nmpu-nrf-junggyeon-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="proposal-lh-nac-nmpu-nrf-junggyeon"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href=".">뇌과학 LLM Wiki</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>검색</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="검색어를 입력하세요" placeholder="검색어를 입력하세요"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="다크 모드"><title>다크 모드</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="라이트 모드"><title>라이트 모드</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="리더 모드"><title>리더 모드</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-220"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>탐색기</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-220" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="./">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>[중견연구 연구계획서·상세] LH·NAc의 NMPU 식욕 담당 신경 발굴 — CaRMA·TRU FACT·Cal Light 통합</a></div></nav><h1 class="article-title">[중견연구 연구계획서·상세] LH·NAc의 NMPU 식욕 담당 신경 발굴 — CaRMA·TRU-FACT·Cal-Light 통합</h1><p show-comma="true" class="content-meta"><time datetime="2026-06-01T15:00:00.000Z">2026년 6월 02일</time><span>17 min read</span></p></div></div><article class="popover-hint"><blockquote class="callout takeaway" data-callout="takeaway">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p>연구 방향 관점의 핵심 </p></div>
+                  
+                </div>
+<div class="callout-content">
+<p><a href="./proposal-lh-nac-nmpu-neuron-discovery" class="internal alias" data-slug="proposal-lh-nac-nmpu-neuron-discovery">LH·NAc NMPU 신경 발굴 계획서</a>의 <strong>한국연구재단 중견연구 상세 양식</strong> 버전(배경·선행연구·방법 대폭 확장). 사용자 lab의 <strong>NMPU 이론·LH LepR microendoscopy·NHP·인간 fMRI</strong> 선행자산 위에, 활성↔분자정체↔투사↔인과를 잇는 <a href="./xu-2020-behavioral-state-coding-by" class="internal alias" data-slug="xu-2020-behavioral-state-coding-by">CaRMA</a>·<a href="./wang-2026-multimodal-alignments-of-in" class="internal alias" data-slug="wang-2026-multimodal-alignments-of-in">TRU-FACT</a>·<a href="./hyun-2022-tagging-active-neurons-by" class="internal alias" data-slug="hyun-2022-tagging-active-neurons-by">Cal-Light</a> 3종을 통합해 LH(Motivation)·NAc(Pleasure/state-value)의 <strong>NMPU 성분별 식욕 세포타입 카탈로그</strong>를 발굴·인과 검증한다. 연구비·일정 수치는 양식 예시.</p>
+</div>
+</blockquote>
+<h1 id="중견연구상세-lhnac의-nmpu-식욕-담당-신경-발굴">[중견연구·상세] LH·NAc의 NMPU 식욕 담당 신경 발굴<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#중견연구상세-lhnac의-nmpu-식욕-담당-신경-발굴" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<ul>
+<li><strong>국문 과제명</strong>: 외측시상하부·측좌핵의 NMPU 식욕 담당 신경 발굴 — 활성–분자정체–투사 정합(CaRMA·TRU-FACT)과 활성 의존 태깅(Cal-Light)의 통합 파이프라인</li>
+<li><strong>영문 과제명</strong>: Discovering NMPU appetite-coding neurons in the lateral hypothalamus and nucleus accumbens by integrating activity–molecular–projection registration (CaRMA, TRU-FACT) with activity-dependent tagging (Cal-Light)</li>
+<li><strong>사업유형</strong>: 개인기초연구 — <strong>중견연구</strong> (5년, 연 3억원 이내 가정) · <strong>연구책임자</strong>: <a href="./person-choi-hyung-jin" class="internal alias" data-slug="person-choi-hyung-jin">최형진</a> (서울대 의대)</li>
+<li><strong>연구분야</strong>: 신경과학 / 식욕·동기 회로 / 분자-기능 정합 방법론</li>
+</ul>
+<hr/>
+<h2 id="1-연구개발과제의-필요성-배경">1. 연구개발과제의 필요성 (배경)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-연구개발과제의-필요성-배경" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="1-1-식욕동기의-다요소-분해--nmpu-패러다임">1-1. 식욕·동기의 다요소 분해 — NMPU 패러다임<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-1-식욕동기의-다요소-분해--nmpu-패러다임" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>식욕은 단일 “배고픔”이 아니라 분리 가능한 심리·신경 성분의 합이다. 연구책임자 lab은 이를 <strong>Need(예측된 에너지 결핍) · Motivation(행동 추동) · Pleasure(쾌락) · Utility(가치-비용 통합)</strong> 4 성분으로 분해한 <strong>NMPU framework</strong>를 제안했다(<a href="./kim-2024-unified-theoretical-framework-underlying-regulation" class="internal alias" data-slug="kim-2024-unified-theoretical-framework-underlying-regulation">Kim et al. 2024, BioEssays</a>·<a href="./concept-need-motivation-pleasure-utility" class="internal" data-slug="concept-need-motivation-pleasure-utility">concept-need-motivation-pleasure-utility</a>). 이 분해는 단순 이론이 아니라 <strong>정량 검증</strong>되었다 — normative model fitting + 광유전학으로 <strong>궁상핵(ARC) AgRP=Need</strong>(motivation 아님), <strong>외측시상하부(LH) LepR=Motivation</strong>임을 분리 입증했다(<a href="./kim-2024-normative-framework-dissociates-need" class="internal alias" data-slug="kim-2024-normative-framework-dissociates-need">Kim et al. 2024, Science Advances</a>). 동시대 연구들도 동기를 입자화된 상태열(seeking→approach→investigation→sustained eating→satiation→aversion)로 분해하며(<a href="./liu-2026-granular-motivational-interaction-and" class="internal alias" data-slug="liu-2026-granular-motivational-interaction-and">Liu &amp; Wang 2026, Neuron</a>) 수렴하고 있다.</p>
+<p>그러나 NMPU의 두 핵심 노드 — <strong>Motivation의 LH</strong>와 <strong>Pleasure/state-value의 NAc</strong> — 가 <strong>어떤 분자 세포타입으로 각 성분을 부호화하는지</strong>는 미해결이다.</p>
+<h3 id="1-2-lhnac의-세포-다양성과-미해결-문제">1-2. LH·NAc의 세포 다양성과 미해결 문제<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-2-lhnac의-세포-다양성과-미해결-문제" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>LH</strong>는 극도로 이질적이다: LepR·GABA(Vgat)·glutamate(Vglut2)·Hcrt(orexin)·Pmch(MCH)·Gal(galanin)·Nts(neurotensin) 등이 섞여 seeking·consummatory·각성·보상·정서를 분담한다(<a href="./concept-lateral-hypothalamus" class="internal" data-slug="concept-lateral-hypothalamus">concept-lateral-hypothalamus</a>·<a href="./cheon-2025-lateral-hypothalamus-and-eating-cell" class="internal alias" data-slug="cheon-2025-lateral-hypothalamus-and-eating-cell">Cheon et al. 2025, EMM</a>). LH는 hunger×anxiety×사회성을 중재하는 arbitration hub이기도 하다(<a href="./korotkova-2026-balancing-acts-lateral-hypothalamic" class="internal" data-slug="korotkova-2026-balancing-acts-lateral-hypothalamic">korotkova-2026-balancing-acts-lateral-hypothalamic</a>).</li>
+<li><strong>NAc</strong>는 D1/D2 medium spiny neuron·ChAT 개재뉴런과 다수 하위형으로 구성되며, 인간에서 loss-of-control eating 직전 저주파 biomarker를 보이고(<a href="./shivacharan-2022-pilot-study-of-responsive-nucleus" class="internal" data-slug="shivacharan-2022-pilot-study-of-responsive-nucleus">shivacharan-2022-pilot-study-of-responsive-nucleus</a>·<a href="./concept-nucleus-accumbens" class="internal" data-slug="concept-nucleus-accumbens">concept-nucleus-accumbens</a>), 최근 VTA 도파민이 <strong>state-value</strong> 신호로서 NAc에 목표 기억(memory module)을 형성함이 밝혀졌다(<a href="./jung-2024-dopamine-mediated-formation-of-a" class="internal alias" data-slug="jung-2024-dopamine-mediated-formation-of-a">Jung et al. 2024, Nat Neurosci</a>).</li>
+<li><strong>핵심 공백</strong>: (i) 어떤 분자형이 어떤 NMPU 성분에 tuning되는가, (ii) 그 세포의 <strong>투사 표적/입력</strong>은 무엇인가, (iii) 그 세포가 식욕에 <strong>인과적</strong>인가 — 세 질문이 동시에 풀린 적이 없다.</li>
+</ul>
+<h3 id="1-3-방법론적-전환점--활성정체투사인과의-통합">1-3. 방법론적 전환점 — 활성·정체·투사·인과의 통합<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-3-방법론적-전환점--활성정체투사인과의-통합" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>전통적으로 in vivo 기능 영상은 “무엇을 하는가”만, 단일세포 전사체/공간전사체는 “누구인가”만 알려주어 둘이 분리돼 있었다. 최근 이 간극을 메우는 도구가 성숙했다(<a href="./concept-activity-molecular-registration" class="internal" data-slug="concept-activity-molecular-registration">concept-activity-molecular-registration</a>):</p>
+<ul>
+<li><strong><a href="./xu-2020-behavioral-state-coding-by" class="internal alias" data-slug="xu-2020-behavioral-state-coding-by">CaRMA</a></strong>(Calcium and RNA Multiplexed Activity; Sternson 2020): in vivo 칼슘 영상 뉴런에 사후 다중 RNA-FISH로 분자정체 부여 → PVH가 <strong>grouped-ensemble coding</strong>(labeled-line 아님)을 씀을 발견.</li>
+<li><strong><a href="./wang-2026-multimodal-alignments-of-in" class="internal alias" data-slug="wang-2026-multimodal-alignments-of-in">TRU-FACT</a></strong>(Schnitzer 2026): optomechanical 정합 + soma-print graph 매칭 + 통계적 신뢰도로 in vivo 영상 ↔ <strong>MERFISH high-plex</strong> ↔ <strong>RNA-barcode retroAAV 투사</strong>를 세포 단위로 정합(10,522 cells·precision 98%), <strong>freely-behaving miniature 2P</strong>까지 지원.</li>
+<li><strong><a href="./hyun-2022-tagging-active-neurons-by" class="internal alias" data-slug="hyun-2022-tagging-active-neurons-by">Cal-Light</a></strong>(Kwon 2022): Ca²⁺ AND 광 동시검출 → 영구 유전자 발현으로 특정 시점 활성 뉴런을 태깅 → 재활성/침묵(tag-then-manipulate). soma-targeting으로 SNR↑, 조건부 KI × cell-type Cre 가능.</li>
+</ul>
+<p>이 3종을 NMPU 분해 과제와 결합하면 처음으로 <strong>“기능(NMPU 성분)–분자정체–투사–인과”를 한 세포에서</strong> 규명할 수 있다.</p>
+<h3 id="1-4-필요성시의성">1-4. 필요성·시의성<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-4-필요성시의성" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>GLP-1RA 시대에도 hedonic 과식·약물 무반응·rebound은 미충족 수요다. NMPU 성분별 세포타입·회로 지도는 <strong>성분 표적 치료</strong>(특정 축의 약물·<a href="./proposal-ttis-feeding-reward-circuits" class="internal alias" data-slug="proposal-ttis-feeding-reward-circuits">비침습 신경조절</a>·DTx)와 <a href="./proposal-nmpu-human-translation" class="internal alias" data-slug="proposal-nmpu-human-translation">인간 번역</a>의 전제다. 도구·이론·표적이 동시에 무르익은 지금이 적기다.</p>
+<h2 id="2-독창성창의성-및-차별성">2. 독창성·창의성 및 차별성<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-독창성창의성-및-차별성" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote>
+<p>① <strong>이론 주도권</strong>: 연구책임자 자체 framework(NMPU, BioEssays 2024)와 그 정량 검증(Science Advances 2024)을 직접 확장. ② <strong>4중 통합</strong>(활성·분자정체·투사·인과)을 단일 파이프라인으로 — 기존은 한두 축만. ③ <strong>발굴→인과의 도구 분업</strong>(CaRMA/TRU-FACT 발굴 → Cal-Light 인과). ④ <strong>grouped-ensemble 가정</strong>(labeled-line 회피, <a href="./xu-2020-behavioral-state-coding-by" class="internal" data-slug="xu-2020-behavioral-state-coding-by">xu-2020-behavioral-state-coding-by</a>) 하의 조합 부호 분석. ⑤ 마우스→<strong>NHP</strong>(<a href="./ha-2024-hypothalamic-neuronal-activation-non-human" class="internal" data-slug="ha-2024-hypothalamic-neuronal-activation-non-human">ha-2024-hypothalamic-neuronal-activation-non-human</a>)→인간 번역 사슬 보유.</p>
+</blockquote>
+<h2 id="3-연구실-선행연구-결과-우리-연구실">3. 연구실 선행연구 결과 (우리 연구실)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-연구실-선행연구-결과-우리-연구실" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>본 과제는 연구책임자 lab의 누적 성과 위에 직접 구축된다:</p>
+<ol>
+<li><strong>NMPU 이론 정립</strong> — <a href="./kim-2024-unified-theoretical-framework-underlying-regulation" class="internal alias" data-slug="kim-2024-unified-theoretical-framework-underlying-regulation">BioEssays 2024</a>: 동기 행동을 Need·Motivation·Pleasure·Utility로 분해하는 통합 framework 제안. (본 과제의 개념 backbone.)</li>
+<li><strong>AgRP=Need / LH LepR=Motivation 정량 분리</strong> — <a href="./kim-2024-normative-framework-dissociates-need" class="internal alias" data-slug="kim-2024-normative-framework-dissociates-need">Science Advances 2024</a>: normative model + 광유전으로 ARC AgRP가 motivation이 아닌 <strong>예측 결핍(Need)</strong> 을, LH LepR이 <strong>Motivation</strong>을 부호화함을 입증. (Aim 1의 직접 출발점.)</li>
+<li><strong>LH LepR의 seeking vs consummatory 분리</strong> — <a href="./lee-2023-lateral-hypothalamic-leptin-receptor" class="internal alias" data-slug="lee-2023-lateral-hypothalamic-leptin-receptor">Nature Communications 2023</a>: <strong>microendoscopy로 LH LepR의 2개 하위집단</strong>(food-seeking vs consummatory)을 분리하고, <strong>NPY가 disinhibition으로 LH LepR의 permissive gate</strong> 역할을 함을 규명. LH LepR = LH food-specific GABA의 79%. (Aim 1·3의 회로·기법 기반: 본 lab은 이미 LH microendoscopy를 수행.)</li>
+<li><strong>LH 세포·해부·시간동역학 종합</strong> — <a href="./cheon-2025-lateral-hypothalamus-and-eating-cell" class="internal alias" data-slug="cheon-2025-lateral-hypothalamus-and-eating-cell">EMM 2025</a>: LH 세포타입·기능 매핑 리뷰. (Aim 1 세포타입 패널 설계 근거.)</li>
+<li><strong>비인간영장류(NHP) LHA 회로 조작</strong> — <a href="./ha-2024-hypothalamic-neuronal-activation-non-human" class="internal alias" data-slug="ha-2024-hypothalamic-neuronal-activation-non-human">Neuron 2024</a>: macaque LHA GABAergic chemogenetic 활성화가 palatable food 한정 goal-directed 식이↑; GABA-PET·7T MRS·rs-fMRI로 검증. (Aim 3 NHP 번역의 직접 플랫폼.)</li>
+<li><strong>DMH GLP-1R cognitive satiation</strong> — <a href="./kim-2024-glp-1-increases-preingestive-satiation" class="internal alias" data-slug="kim-2024-glp-1-increases-preingestive-satiation">Science 2024</a>: 인간 RCT + 마우스 광유전·photometry·microendoscopy·CRACM로 DMH GLP-1R→ARC AgRP 회로 규명. (다회로 in vivo 영상·CRACM 역량 입증.)</li>
+<li><strong>행동 phase framework</strong> — <a href="./lee-2019-food-craving-seeking-and" class="internal alias" data-slug="lee-2019-food-craving-seeking-and">JOMES 2019</a>: craving→seeking→consumption phase 분해 및 phase×종별 측정법. (NMPU 분해 행동 패러다임 설계의 lab 원전.)</li>
+<li><strong>인간 음식 cue fMRI</strong> — <a href="./bae-2019-glucagon-like-peptide-1-receptor" class="internal alias" data-slug="bae-2019-glucagon-like-peptide-1-receptor">DMJ 2019</a>: lean vs obese GLP-1RA 음식 cue 뇌반응 차별 조절. (인간 번역 연계.)</li>
+<li><strong>임상 통합 — hijacked brain·DTx</strong> — <a href="./lee-2025-hijacked-brain-modern-obesity-cue" class="internal alias" data-slug="lee-2025-hijacked-brain-modern-obesity-cue">JOMES 2025</a>·<a href="./concept-digital-therapeutics" class="internal" data-slug="concept-digital-therapeutics">concept-digital-therapeutics</a>. (성과 활용 경로.)</li>
+</ol>
+<p>→ 요약: 본 lab은 <strong>NMPU 이론 + LH LepR microendoscopy + 다회로 in vivo 영상/CRACM + NHP + 인간 fMRI</strong>를 모두 보유. 본 과제는 여기에 <strong>활성↔정체↔투사↔인과 통합 방법(3종)</strong> 을 더해 세포타입 해상도로 도약한다.</p>
+<h2 id="4-연구개발-내용-및-방법-연차별상세">4. 연구개발 내용 및 방법 (연차별·상세)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-연구개발-내용-및-방법-연차별상세" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="4-a-nmpu--lhnac-세포타입-가설-지도-발굴-매트릭스">4-A. NMPU × LH/NAc 세포타입 가설 지도 (발굴 매트릭스)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-a-nmpu--lhnac-세포타입-가설-지도-발굴-매트릭스" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>본 과제의 핵심 산출물 형태를 미리 제시한다. <strong>✔=기존 확립</strong>, <strong>(발굴)=본 과제 발굴/검증 대상</strong>. 단일 labeled-line이 아니라 <a href="./xu-2020-behavioral-state-coding-by" class="internal alias" data-slug="xu-2020-behavioral-state-coding-by">grouped-ensemble</a> 조합 부호를 가정한다.</p>
+<p><strong>표 1. NMPU 성분 × 표적 세포타입 가설 매트릭스</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>NMPU 성분</th><th>주 노드</th><th>LH 후보 세포타입</th><th>NAc 후보 세포타입</th><th>예상 투사/입력</th><th>근거·상태</th></tr></thead><tbody><tr><td><strong>Need</strong>(예측 결핍)</td><td>ARC</td><td>LH LepR 일부(?)</td><td>—</td><td>ARC AgRP → PVN·LH</td><td>ARC AgRP=Need <strong>✔</strong>(<a href="./kim-2024-normative-framework-dissociates-need" class="internal alias" data-slug="kim-2024-normative-framework-dissociates-need">Sci Adv</a>); LH/NAc 기여=(발굴)</td></tr><tr><td><strong>Motivation</strong>(seeking·추동)</td><td>LH</td><td><strong>LepR^seeking ✔</strong>, Vgat/GABA, Hcrt</td><td>D1 MSN(approach)</td><td>LH→VTA; VTA-DA→NAc D1</td><td>LH LepR=Motivation <strong>✔</strong>, seeking subpop <strong>✔</strong>(<a href="./lee-2023-lateral-hypothalamic-leptin-receptor" class="internal alias" data-slug="lee-2023-lateral-hypothalamic-leptin-receptor">Nat Commun</a>); 분자형=(발굴)</td></tr><tr><td><strong>Pleasure</strong>(consummatory·쾌락)</td><td>NAc</td><td><strong>LepR^consummatory ✔</strong>, Pmch/MCH, Vgat</td><td>D1/D2 hedonic(μ-opioid)</td><td>LH↔NAc shell; NAc shell→VP</td><td>LH consummatory subpop <strong>✔</strong>; NAc=Pleasure(가설); 세포형=(발굴)</td></tr><tr><td><strong>Utility</strong>(가치-비용·state-value)</td><td>NAc/OFC</td><td>LH arbitration(?)</td><td><strong>D1/D2 value, ChAT</strong></td><td>VTA-DA(state-value)→NAc; vHPC·BLA→NAc</td><td>NAc state-value <strong>✔</strong>(<a href="./jung-2024-dopamine-mediated-formation-of-a" class="internal alias" data-slug="jung-2024-dopamine-mediated-formation-of-a">NN 2024</a>); 세포형 분해=(발굴)</td></tr></tbody></table></div>
+<p><strong>표 2. LH 세포타입별 가설(Aim 1 발굴 대상)</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>LH 세포타입</th><th>가설 NMPU 성분</th><th>phase</th><th>예상 투사</th><th>상태</th></tr></thead><tbody><tr><td><strong>LepR</strong>(GABA; food-GABA의 79%)</td><td>Motivation+Pleasure (2 subpop)</td><td>seeking/consummatory</td><td>VTA·NAc·PVN</td><td><strong>✔</strong>(<a href="./lee-2023-lateral-hypothalamic-leptin-receptor" class="internal" data-slug="lee-2023-lateral-hypothalamic-leptin-receptor">lee-2023-lateral-hypothalamic-leptin-receptor</a>)</td></tr><tr><td>Vgat / GABA</td><td>Motivation·Pleasure</td><td>both</td><td>VTA(reward)</td><td>(발굴)</td></tr><tr><td>Vglut2 / Glu</td><td>aversion·satiation(?)</td><td>satiation</td><td>LHb·PVN</td><td>(발굴)</td></tr><tr><td>Hcrt / orexin</td><td>Motivation·arousal</td><td>seeking</td><td>VTA·광범위</td><td>(발굴)</td></tr><tr><td>Pmch / MCH</td><td>consummatory·orexigenic</td><td>consummatory</td><td>dlHPC(<a href="./barbosa-2023-an-orexigenic-subnetwork-within-the" class="internal" data-slug="barbosa-2023-an-orexigenic-subnetwork-within-the">barbosa-2023-an-orexigenic-subnetwork-within-the</a>)·광범위</td><td>(발굴)</td></tr><tr><td>Gal · Nts</td><td>reward·feeding</td><td>mixed</td><td>VTA</td><td>(발굴)</td></tr></tbody></table></div>
+<p><strong>표 3. NAc 세포타입별 가설(Aim 2 발굴 대상)</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>NAc 세포타입</th><th>가설 NMPU 성분</th><th>입력 / 출력</th><th>상태</th></tr></thead><tbody><tr><td><strong>D1 MSN</strong></td><td>Pleasure·Motivation(approach)·state-value</td><td>VTA-DA→ / →VP·VTA</td><td>(발굴; Jung 2024 활성 48% Drd1)</td></tr><tr><td><strong>D2 MSN</strong></td><td>Utility(cost)·avoidance</td><td>→VP(indirect)</td><td>(발굴)</td></tr><tr><td><strong>ChAT 개재뉴런</strong></td><td>state/salience gating</td><td>local</td><td>(발굴; Jung 2024 활성도 최고)</td></tr></tbody></table></div>
+<p><strong>그림 1. NMPU 흐름 × LH/NAc 회로 × 방법 적용 개략도</strong></p>
+<pre><button class="expand-button" aria-label="Expand mermaid diagram" data-view-component="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" d="M3.72 3.72a.75.75 0 011.06 1.06L2.56 7h10.88l-2.22-2.22a.75.75 0 011.06-1.06l3.5 3.5a.75.75 0 010 1.06l-3.5 3.5a.75.75 0 11-1.06-1.06l2.22-2.22H2.56l2.22 2.22a.75.75 0 11-1.06 1.06l-3.5-3.5a.75.75 0 010-1.06l3.5-3.5z"></path></svg></button><code class="mermaid" data-clipboard="&quot;flowchart LR\n  AgRP[\&quot;ARC AgRP&lt;br/>Need ✔\&quot;]\n  subgraph LHb[\&quot;LH — Motivation\&quot;]\n    LRs[\&quot;LepR seeking ✔\&quot;]\n    LRc[\&quot;LepR consummatory ✔\&quot;]\n    OTH[\&quot;Vgat·Hcrt·Pmch·Gal·Nts&lt;br/>(발굴)\&quot;]\n  end\n  subgraph NAcb[\&quot;NAc — Pleasure / Utility\&quot;]\n    D1[\&quot;D1 MSN\&quot;]\n    D2[\&quot;D2 MSN\&quot;]\n    CH[\&quot;ChAT\&quot;]\n  end\n  VTA[\&quot;VTA-DA&lt;br/>state-value ✔\&quot;]\n  VP[\&quot;Ventral pallidum\&quot;]\n  AgRP --> LRs\n  LRs --> VTA\n  OTH --> VTA\n  VTA --> D1\n  VTA --> D2\n  LRc --> NAcb\n  D1 --> VP\n  D2 --> VP&quot;">flowchart LR
+  AgRP[&quot;ARC AgRP&lt;br/>Need ✔&quot;]
+  subgraph LHb[&quot;LH — Motivation&quot;]
+    LRs[&quot;LepR seeking ✔&quot;]
+    LRc[&quot;LepR consummatory ✔&quot;]
+    OTH[&quot;Vgat·Hcrt·Pmch·Gal·Nts&lt;br/>(발굴)&quot;]
+  end
+  subgraph NAcb[&quot;NAc — Pleasure / Utility&quot;]
+    D1[&quot;D1 MSN&quot;]
+    D2[&quot;D2 MSN&quot;]
+    CH[&quot;ChAT&quot;]
+  end
+  VTA[&quot;VTA-DA&lt;br/>state-value ✔&quot;]
+  VP[&quot;Ventral pallidum&quot;]
+  AgRP --> LRs
+  LRs --> VTA
+  OTH --> VTA
+  VTA --> D1
+  VTA --> D2
+  LRc --> NAcb
+  D1 --> VP
+  D2 --> VP
+</code><div id="mermaid-container" role="dialog"><div id="mermaid-space"><div class="mermaid-content"></div></div></div></pre>
+<blockquote>
+<p>방법 적용: <strong>CaRMA·TRU-FACT</strong> = 각 노드의 활성→분자정체→투사 <strong>발굴</strong>(Aim 1·2). <strong>Cal-Light</strong> = NMPU epoch 활성 세포 <strong>인과 검증</strong>(Aim 3). 모든 화살표·세포의 NMPU 배정은 가설이며 본 과제로 확정.</p>
+</blockquote>
+<h3 id="공통--nmpu-분해-행동-패러다임">공통 — NMPU 분해 행동 패러다임<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#공통--nmpu-분해-행동-패러다임" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>4 성분을 직교 분리하는 통합 과제를 설계한다(본 lab phase framework <a href="./lee-2019-food-craving-seeking-and" class="internal" data-slug="lee-2019-food-craving-seeking-and">lee-2019-food-craving-seeking-and</a> + granular states <a href="./liu-2026-granular-motivational-interaction-and" class="internal" data-slug="liu-2026-granular-motivational-interaction-and">liu-2026-granular-motivational-interaction-and</a> 기반):</p>
+<ul>
+<li><strong>Need</strong>: 단계적 caloric deficit(절식 시간·열량 차감)로 예측 결핍 조작; ghrelin/leptin 약리 비교.</li>
+<li><strong>Motivation</strong>: progressive-ratio breakpoint·effort·seeking phase(접근 잠복기·시도 횟수).</li>
+<li><strong>Pleasure</strong>: palatable consummatory; <strong>lick microstructure</strong>(burst size=hedonic)·hedonic 평정.</li>
+<li><strong>Utility</strong>: cost-benefit 선택·outcome devaluation·delay discounting.
+행동 readout을 NMPU 계산모델(<a href="./kim-2024-normative-framework-dissociates-need" class="internal alias" data-slug="kim-2024-normative-framework-dissociates-need">normative</a> + <a href="./weber-2025-interoceptive-origin-reinforcement-learning" class="internal alias" data-slug="weber-2025-interoceptive-origin-reinforcement-learning">interoceptive RL</a>)로 fitting해 시점별 성분 가중치를 산출, 신경 활성과 정합한다.</li>
+</ul>
+<h3 id="aim-1-12년--lh-nmpu-성분별-세포타입투사-발굴">Aim 1 (1–2년) — LH: NMPU 성분별 세포타입·투사 발굴<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#aim-1-12년--lh-nmpu-성분별-세포타입투사-발굴" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>영상</strong>: GRIN microendoscope 1p/2p GCaMP6 volumetric Ca²⁺(본 lab LH microendoscopy 경험 <a href="./lee-2023-lateral-hypothalamic-leptin-receptor" class="internal" data-slug="lee-2023-lateral-hypothalamic-leptin-receptor">lee-2023-lateral-hypothalamic-leptin-receptor</a>); freely-behaving은 TRU-FACT 호환 miniature 2p.</li>
+<li><strong>분자정체 — CaRMA</strong>: 영상 후 ex vivo↔in vivo 정합 → 반복 다중 RNA-FISH로 <strong>LH 패널</strong>(Lepr·Vgat·Vglut2·Hcrt·Pmch·Gal·Nts·Slc17a6·Gad2 등) 부여. 분자 cluster별 NMPU tuning purity 분석(grouped-ensemble 틀).</li>
+<li><strong>투사 — TRU-FACT</strong>: MERFISH high-plex(수백 유전자)로 세포형 정밀화 + <strong>RNA-barcode retroAAV</strong>(VTA·NAc·PVN·뇌간 주입)로 영상 뉴런의 <strong>투사 표적</strong> 동정; soma-print 매칭 + per-cell 통계(p·likelihood).</li>
+<li><strong>산출</strong>: “Motivation-tuned LH 뉴런 = 분자형 × 투사” 지도; <a href="./kim-2024-normative-framework-dissociates-need" class="internal alias" data-slug="kim-2024-normative-framework-dissociates-need">LH LepR=Motivation</a>의 세포·회로 해상도 확장 및 신규 세포타입 발굴.</li>
+</ul>
+<h3 id="aim-2-24년--nac-pleasurestate-value-세포타입입출력-발굴">Aim 2 (2–4년) — NAc: Pleasure/state-value 세포타입·입출력 발굴<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#aim-2-24년--nac-pleasurestate-value-세포타입입출력-발굴" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>영상</strong>: NAc(medial shell 포함) GRIN Ca²⁺; 동일 NMPU 과제.</li>
+<li><strong>분자정체·투사</strong>: CaRMA + TRU-FACT로 D1/D2/ChAT 및 MERFISH finer 하위형에 Pleasure/Utility/state-value tuning 매핑; VTA^DA·vHPC·BLA <strong>입력</strong>과 ventral pallidum 등 <strong>출력</strong> 정합(<a href="./jung-2024-dopamine-mediated-formation-of-a" class="internal alias" data-slug="jung-2024-dopamine-mediated-formation-of-a">state-value</a> 확장).</li>
+<li><strong>산출</strong>: NAc Pleasure/Utility 담당 분자형·회로 지도, LOC eating biomarker(<a href="./shivacharan-2022-pilot-study-of-responsive-nucleus" class="internal" data-slug="shivacharan-2022-pilot-study-of-responsive-nucleus">shivacharan-2022-pilot-study-of-responsive-nucleus</a>)의 세포 기원 후보.</li>
+</ul>
+<h3 id="aim-3-35년--인과-검증--nhp-번역">Aim 3 (3–5년) — 인과 검증 + NHP 번역<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#aim-3-35년--인과-검증--nhp-번역" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>Cal-Light tag-then-manipulate</strong>: 특정 NMPU epoch(seeking=Motivation vs consummatory=Pleasure) 활성 LH·NAc 뉴런을 <a href="./hyun-2022-tagging-active-neurons-by" class="internal alias" data-slug="hyun-2022-tagging-active-neurons-by">soma-targeted Cal-Light</a>로 태깅(짧은 광창·~30초 간격) → ChrimsonR 재활성/NpHR 침묵으로 식욕 성분 인과 검증. 조건부 ST-Cal-Light KI × <strong>cell-type Cre</strong>(Lepr-Cre·Drd1-Cre·Vgat-Cre 등)로 Aim 1·2에서 발굴된 분자형 특이 태깅.</li>
+<li><strong>회로 인과</strong>: projection-specific(retro-Cre) Cal-Light로 표적 경로(LH→VTA/NAc, NAc→VP) 인과 분해.</li>
+<li><strong>NHP 번역</strong>: <a href="./ha-2024-hypothalamic-neuronal-activation-non-human" class="internal alias" data-slug="ha-2024-hypothalamic-neuronal-activation-non-human">macaque 플랫폼</a>에서 핵심 세포타입/경로를 chemogenetic·영상으로 검증(rodent→primate).</li>
+<li><strong>분석·통계</strong>: ensemble decoding(세포타입 1개당 1뉴런 디코딩, <a href="./xu-2020-behavioral-state-coding-by" class="internal" data-slug="xu-2020-behavioral-state-coding-by">xu-2020-behavioral-state-coding-by</a> 방식), 조합 부호 모델, mixed-effects; <strong>암수 모두</strong>(sex as biological variable), 사전 power 분석, parameter recovery로 계산모델 식별성 확보.</li>
+</ul>
+<h2 id="5-추진전략-및-위험관리">5. 추진전략 및 위험관리<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-추진전략-및-위험관리" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>전략</strong>: 발굴(Aim1·2 CaRMA/TRU-FACT)→인과(Aim3 Cal-Light)→번역(NHP)의 단계적 위험 감축. LH 먼저(본 lab 강점)→NAc 확장.</li>
+<li><strong>위험·대응</strong>:
+<ul>
+<li>심부 영상-사후 정합 → TRU-FACT optomechanical·soma-print(GRIN 지원).</li>
+<li>NMPU 행동 직교화 실패 → granular-state 과제·계산 분리·devaluation 통제.</li>
+<li>Cal-Light 시점 누출 → soma-targeting·짧은 광창·cell-type Cre 제한.</li>
+<li>세포타입-기능 다대다 → grouped-ensemble·조합 부호 분석(labeled-line 가정 회피).</li>
+<li>retroAAV tropism 편향 → 다중 serotype·역행 대조.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-연구역량-및-인프라">6. 연구역량 및 인프라<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-연구역량-및-인프라" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>연구책임자(<a href="./person-choi-hyung-jin" class="internal" data-slug="person-choi-hyung-jin">person-choi-hyung-jin</a>)</strong>: NMPU 이론·LH LepR microendoscopy·다회로 in vivo 영상/CRACM·NHP·인간 fMRI 전 라인 보유(§3).</li>
+<li><strong>협력</strong>: 활성 태깅·NAc 보상 회로(<a href="./person-kwon-hyung-bae" class="internal alias" data-slug="person-kwon-hyung-bae">Kwon</a> Cal-Light), 정합 방법(TRU-FACT/CaRMA 계열), 계산신경과학(RL 모델), 인간 침습(<a href="./person-halpern-casey" class="internal alias" data-slug="person-halpern-casey">Halpern</a>).</li>
+<li><strong>인프라</strong>: GRIN microendoscope·miniature 2P, MERFISH/공간전사체 코어, NHP 시설, 7T MRI, 전산 클러스터.</li>
+</ul>
+<h2 id="7-기대효과-및-활용방안">7. 기대효과 및 활용방안<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7-기대효과-및-활용방안" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><strong>학술</strong>: LH·NAc의 <strong>NMPU 성분별 식욕 세포타입 카탈로그</strong>(분자·투사·인과) — 이론을 분자·회로 지도로 전환.</li>
+<li><strong>임상</strong>: 성분 표적 치료(약물·<a href="./proposal-ttis-feeding-reward-circuits" class="internal alias" data-slug="proposal-ttis-feeding-reward-circuits">tTIS</a>·DTx)의 cell-type 근거; LOC eating biomarker 세포 기원.</li>
+<li><strong>번역</strong>: <a href="./proposal-nmpu-human-translation" class="internal alias" data-slug="proposal-nmpu-human-translation">NMPU 인간 번역</a>의 동물 ground truth; <a href="./concept-hypomap" class="internal alias" data-slug="concept-hypomap">atlas</a> cross-reference.</li>
+<li><strong>확산</strong>: 식락학 교재 <a href="./overview-sikrakhak-book-project" class="internal alias" data-slug="overview-sikrakhak-book-project">Ch 13–15</a> 연계.</li>
+</ul>
+<h2 id="8-연구비-예시--작성-시-조정">8. 연구비 (예시 — 작성 시 조정)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#8-연구비-예시--작성-시-조정" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>규모: 중견연구 가정 <strong>연 ~2억원 × 5년</strong>.</li>
+<li>항목: 인건비(박사후·대학원생·계산), GRIN/miniscope·2P 영상 장비·소모품, <strong>MERFISH/RNA-FISH 시약</strong>, retroAAV 제작, Cal-Light 바이러스·KI 마우스, NHP 사육·실험, 전산.</li>
+</ul>
+<h2 id="9-참고문헌-wiki-내-근거">9. 참고문헌 (wiki 내 근거)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#9-참고문헌-wiki-내-근거" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><a href="./kim-2024-unified-theoretical-framework-underlying-regulation" class="internal" data-slug="kim-2024-unified-theoretical-framework-underlying-regulation">kim-2024-unified-theoretical-framework-underlying-regulation</a> · <a href="./kim-2024-normative-framework-dissociates-need" class="internal" data-slug="kim-2024-normative-framework-dissociates-need">kim-2024-normative-framework-dissociates-need</a> · <a href="./lee-2023-lateral-hypothalamic-leptin-receptor" class="internal" data-slug="lee-2023-lateral-hypothalamic-leptin-receptor">lee-2023-lateral-hypothalamic-leptin-receptor</a> · <a href="./cheon-2025-lateral-hypothalamus-and-eating-cell" class="internal" data-slug="cheon-2025-lateral-hypothalamus-and-eating-cell">cheon-2025-lateral-hypothalamus-and-eating-cell</a> · <a href="./ha-2024-hypothalamic-neuronal-activation-non-human" class="internal" data-slug="ha-2024-hypothalamic-neuronal-activation-non-human">ha-2024-hypothalamic-neuronal-activation-non-human</a> · <a href="./kim-2024-glp-1-increases-preingestive-satiation" class="internal" data-slug="kim-2024-glp-1-increases-preingestive-satiation">kim-2024-glp-1-increases-preingestive-satiation</a> · <a href="./lee-2019-food-craving-seeking-and" class="internal" data-slug="lee-2019-food-craving-seeking-and">lee-2019-food-craving-seeking-and</a> · <a href="./bae-2019-glucagon-like-peptide-1-receptor" class="internal" data-slug="bae-2019-glucagon-like-peptide-1-receptor">bae-2019-glucagon-like-peptide-1-receptor</a> · <a href="./xu-2020-behavioral-state-coding-by" class="internal" data-slug="xu-2020-behavioral-state-coding-by">xu-2020-behavioral-state-coding-by</a> · <a href="./wang-2026-multimodal-alignments-of-in" class="internal" data-slug="wang-2026-multimodal-alignments-of-in">wang-2026-multimodal-alignments-of-in</a> · <a href="./hyun-2022-tagging-active-neurons-by" class="internal" data-slug="hyun-2022-tagging-active-neurons-by">hyun-2022-tagging-active-neurons-by</a> · <a href="./jung-2024-dopamine-mediated-formation-of-a" class="internal" data-slug="jung-2024-dopamine-mediated-formation-of-a">jung-2024-dopamine-mediated-formation-of-a</a> · <a href="./liu-2026-granular-motivational-interaction-and" class="internal" data-slug="liu-2026-granular-motivational-interaction-and">liu-2026-granular-motivational-interaction-and</a> · <a href="./weber-2025-interoceptive-origin-reinforcement-learning" class="internal" data-slug="weber-2025-interoceptive-origin-reinforcement-learning">weber-2025-interoceptive-origin-reinforcement-learning</a> · <a href="./shivacharan-2022-pilot-study-of-responsive-nucleus" class="internal" data-slug="shivacharan-2022-pilot-study-of-responsive-nucleus">shivacharan-2022-pilot-study-of-responsive-nucleus</a> · <a href="./korotkova-2026-balancing-acts-lateral-hypothalamic" class="internal" data-slug="korotkova-2026-balancing-acts-lateral-hypothalamic">korotkova-2026-balancing-acts-lateral-hypothalamic</a></p>
+<h2 id="관련-페이지">관련 페이지<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#관련-페이지" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="./proposal-lh-nac-nmpu-neuron-discovery" class="internal" data-slug="proposal-lh-nac-nmpu-neuron-discovery">proposal-lh-nac-nmpu-neuron-discovery</a> — 동일 과제의 과학 상세(요약) 버전.</li>
+<li><a href="./overview-future-research-directions" class="internal" data-slug="overview-future-research-directions">overview-future-research-directions</a> — 상위 로드맵.</li>
+<li><a href="./concept-need-motivation-pleasure-utility" class="internal" data-slug="concept-need-motivation-pleasure-utility">concept-need-motivation-pleasure-utility</a> · <a href="./concept-lateral-hypothalamus" class="internal" data-slug="concept-lateral-hypothalamus">concept-lateral-hypothalamus</a> · <a href="./concept-nucleus-accumbens" class="internal" data-slug="concept-nucleus-accumbens">concept-nucleus-accumbens</a> · <a href="./concept-activity-molecular-registration" class="internal" data-slug="concept-activity-molecular-registration">concept-activity-molecular-registration</a> — 핵심 개념·표적·방법 hub.</li>
+<li><a href="./proposal-nmpu-human-translation" class="internal" data-slug="proposal-nmpu-human-translation">proposal-nmpu-human-translation</a> · <a href="./proposal-nmpu-nrf-junggyeon" class="internal" data-slug="proposal-nmpu-nrf-junggyeon">proposal-nmpu-nrf-junggyeon</a> — 자매 NMPU 과제.</li>
+<li><a href="./person-choi-hyung-jin" class="internal" data-slug="person-choi-hyung-jin">person-choi-hyung-jin</a> · <a href="./person-kwon-hyung-bae" class="internal" data-slug="person-kwon-hyung-bae">person-kwon-hyung-bae</a> — 연구진·도구 협력.</li>
+</ul></article><hr/><div class="page-footer"><div class="giscus" data-repo="sanghunka/llm-wiki" data-repo-id="R_kgDOTD1o_Q" data-category="Announcements" data-category-id="DIC_kwDOTD1o_c4C_ywC" data-mapping="pathname" data-strict="1" data-reactions-enabled="1" data-input-position="bottom" data-light-theme="light" data-dark-theme="dark" data-theme-url="https://hjchoiSNU.github.io/llm-wiki/static/giscus" data-lang="ko"></div></div></div><div class="right sidebar"><div class="graph"><h3>그래프 뷰</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-213" aria-expanded="true"><h3>목차</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#중견연구상세-lhnac의-nmpu-식욕-담당-신경-발굴" data-for="중견연구상세-lhnac의-nmpu-식욕-담당-신경-발굴">[중견연구·상세] LH·NAc의 NMPU 식욕 담당 신경 발굴</a></li><li class="depth-1"><a href="#1-연구개발과제의-필요성-배경" data-for="1-연구개발과제의-필요성-배경">1. 연구개발과제의 필요성 (배경)</a></li><li class="depth-2"><a href="#1-1-식욕동기의-다요소-분해--nmpu-패러다임" data-for="1-1-식욕동기의-다요소-분해--nmpu-패러다임">1-1. 식욕·동기의 다요소 분해 — NMPU 패러다임</a></li><li class="depth-2"><a href="#1-2-lhnac의-세포-다양성과-미해결-문제" data-for="1-2-lhnac의-세포-다양성과-미해결-문제">1-2. LH·NAc의 세포 다양성과 미해결 문제</a></li><li class="depth-2"><a href="#1-3-방법론적-전환점--활성정체투사인과의-통합" data-for="1-3-방법론적-전환점--활성정체투사인과의-통합">1-3. 방법론적 전환점 — 활성·정체·투사·인과의 통합</a></li><li class="depth-2"><a href="#1-4-필요성시의성" data-for="1-4-필요성시의성">1-4. 필요성·시의성</a></li><li class="depth-1"><a href="#2-독창성창의성-및-차별성" data-for="2-독창성창의성-및-차별성">2. 독창성·창의성 및 차별성</a></li><li class="depth-1"><a href="#3-연구실-선행연구-결과-우리-연구실" data-for="3-연구실-선행연구-결과-우리-연구실">3. 연구실 선행연구 결과 (우리 연구실)</a></li><li class="depth-1"><a href="#4-연구개발-내용-및-방법-연차별상세" data-for="4-연구개발-내용-및-방법-연차별상세">4. 연구개발 내용 및 방법 (연차별·상세)</a></li><li class="depth-2"><a href="#4-a-nmpu--lhnac-세포타입-가설-지도-발굴-매트릭스" data-for="4-a-nmpu--lhnac-세포타입-가설-지도-발굴-매트릭스">4-A. NMPU × LH/NAc 세포타입 가설 지도 (발굴 매트릭스)</a></li><li class="depth-2"><a href="#공통--nmpu-분해-행동-패러다임" data-for="공통--nmpu-분해-행동-패러다임">공통 — NMPU 분해 행동 패러다임</a></li><li class="depth-2"><a href="#aim-1-12년--lh-nmpu-성분별-세포타입투사-발굴" data-for="aim-1-12년--lh-nmpu-성분별-세포타입투사-발굴">Aim 1 (1–2년) — LH: NMPU 성분별 세포타입·투사 발굴</a></li><li class="depth-2"><a href="#aim-2-24년--nac-pleasurestate-value-세포타입입출력-발굴" data-for="aim-2-24년--nac-pleasurestate-value-세포타입입출력-발굴">Aim 2 (2–4년) — NAc: Pleasure/state-value 세포타입·입출력 발굴</a></li><li class="depth-2"><a href="#aim-3-35년--인과-검증--nhp-번역" data-for="aim-3-35년--인과-검증--nhp-번역">Aim 3 (3–5년) — 인과 검증 + NHP 번역</a></li><li class="depth-1"><a href="#5-추진전략-및-위험관리" data-for="5-추진전략-및-위험관리">5. 추진전략 및 위험관리</a></li><li class="depth-1"><a href="#6-연구역량-및-인프라" data-for="6-연구역량-및-인프라">6. 연구역량 및 인프라</a></li><li class="depth-1"><a href="#7-기대효과-및-활용방안" data-for="7-기대효과-및-활용방안">7. 기대효과 및 활용방안</a></li><li class="depth-1"><a href="#8-연구비-예시--작성-시-조정" data-for="8-연구비-예시--작성-시-조정">8. 연구비 (예시 — 작성 시 조정)</a></li><li class="depth-1"><a href="#9-참고문헌-wiki-내-근거" data-for="9-참고문헌-wiki-내-근거">9. 참고문헌 (wiki 내 근거)</a></li><li class="depth-1"><a href="#관련-페이지" data-for="관련-페이지">관련 페이지</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>백링크</h3><ul id="list-2" class="overflow"><li><a href="./" class="internal">뇌과학 LLM Wiki</a></li><li><a href="./log" class="internal">log</a></li><li><a href="./overview-research-proposals" class="internal">연구계획서 비교 hub (Research Proposals Overview)</a></li><li><a href="./proposal-dmh-glp1r-nrf-junggyeon" class="internal">[중견연구 연구계획서] DMH GLP-1R cognitive satiation의 인간 영상 검증</a></li><li><a href="./proposal-lh-nac-nmpu-neuron-discovery" class="internal">[연구계획서] LH·NAc의 NMPU 식욕 담당 신경 발굴 — CaRMA·TRU-FACT·Cal-Light 통합</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="./postscript.js" type="module" data-persist="true"></script></html>
